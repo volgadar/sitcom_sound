@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/usr103/workspace/cs/sitcom_l/sitcom_l/sitcom_l.csproj": {}
+  },
+  "projects": {
+    "/home/usr103/workspace/cs/sitcom_l/sitcom_l/sitcom_l.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/usr103/workspace/cs/sitcom_l/sitcom_l/sitcom_l.csproj",
+        "projectName": "sitcom_l",
+        "projectPath": "/home/usr103/workspace/cs/sitcom_l/sitcom_l/sitcom_l.csproj",
+        "packagesPath": "/home/usr103/.nuget/packages/",
+        "outputPath": "/home/usr103/workspace/cs/sitcom_l/sitcom_l/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/usr103/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "NAudio": {
+              "target": "Package",
+              "version": "[2.2.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/7.0.410/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
